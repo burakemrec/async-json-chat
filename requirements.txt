@@ -1,0 +1,3 @@
+aioconsole==0.8.2 \
+    --hash=sha256:00f3fabd6de5df2fad635e1e6a13ebe5bb2456b83b31e881ae41bc5862fd6a68 \
+    --hash=sha256:25cb5530f58f7ab431e9af84fbb5417178287b6c3300d5b1185e3b129a227cef
